@@ -1,0 +1,8 @@
+{
+  "PqcSshLabStack": {
+    "InstanceId": "i-0735f5adc433a59e8",
+    "PublicIp": "54.151.138.172",
+    "SshCommand": "ssh -i ~/.ssh/pqc-lab ubuntu@54.151.138.172",
+    "PqcSshCommand": "ssh -v -S none -i ~/.ssh/pqc-lab -o KexAlgorithms=mlkem768x25519-sha256 ubuntu@54.151.138.172"
+  }
+}
